@@ -1,0 +1,17 @@
+# ESP-IDF build artifacts
+firmware/build/
+firmware/managed_components/
+firmware/.gitmodules
+firmware/sdkconfig.old
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
